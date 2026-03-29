@@ -1,0 +1,32 @@
+Explicação das Estruturas de Decisão
+
+Durante a resolução dos exercícios foram utilizadas estruturas de decisão para controlar o fluxo do programa e permitir que diferentes ações fossem executadas conforme as condições informadas pelo usuário.
+
+if
+Utilizado para adicionar uma condição. O bloco de código dentro do if será executado somente se a condição for verdadeira.
+
+elif
+Utilizado para adicionar uma nova condição caso a anterior não seja atendida. Pode-se usar vários elif para verificar diferentes possibilidades.
+
+else
+Utilizado quando nenhuma das condições anteriores for verdadeira. Funciona como uma opção padrão.
+
+and
+Significa "e". É utilizado quando duas ou mais condições precisam ser verdadeiras ao mesmo tempo.
+
+Exemplo:
+if valor1 == 1 and valor2 == 2:
+    print("valor")
+
+Nesse caso, a palavra "valor" só será exibida se valor1 for igual a 1 e valor2 for igual a 2.
+
+or
+Significa "ou". É utilizado quando apenas uma das condições precisa ser verdadeira.
+
+Exemplo:
+if valor1 == 1 or valor2 == 2:
+    print("valor")
+
+Nesse caso, a palavra "valor" será exibida se valor1 for igual a 1 ou se valor2 for igual a 2.
+
+Essas estruturas foram utilizadas ao longo dos exercícios para verificar faixas de valores, validar dados informados pelo usuário e executar diferentes ações conforme cada situação.
